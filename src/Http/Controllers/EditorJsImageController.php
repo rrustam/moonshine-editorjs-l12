@@ -6,10 +6,10 @@ namespace Rrustam\MoonshineEditorJs\Http\Controllers;
 
 use Illuminate\Http\JsonResponse;
 use Illuminate\Routing\Controller;
-use Sckatik\MoonshineEditorJs\Http\Requests\DeleteImageRequest;
-use Sckatik\MoonshineEditorJs\Http\Requests\UploadImageByFileRequest;
-use Sckatik\MoonshineEditorJs\Http\Requests\UploadImageByUrlRequest;
-use Sckatik\MoonshineEditorJs\Support\LoadImage;
+use Rrustam\MoonshineEditorJs\Http\Requests\DeleteImageRequest;
+use Rrustam\MoonshineEditorJs\Http\Requests\UploadImageByFileRequest;
+use Rrustam\MoonshineEditorJs\Http\Requests\UploadImageByUrlRequest;
+use Rrustam\MoonshineEditorJs\Support\LoadImage;
 use Spatie\Image\Exceptions\CouldNotLoadImage;
 
 class EditorJsImageController extends Controller

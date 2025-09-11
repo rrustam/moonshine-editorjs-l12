@@ -6,8 +6,8 @@ namespace Rrustam\MoonshineEditorJs\Http\Controllers;
 
 use Illuminate\Http\JsonResponse;
 use Illuminate\Routing\Controller;
-use Sckatik\MoonshineEditorJs\Http\Requests\LoadDataByLinkRequest;
-use Sckatik\MoonshineEditorJs\Support\LoadDataByLink;
+use Rrustam\MoonshineEditorJs\Http\Requests\LoadDataByLinkRequest;
+use Rrustam\MoonshineEditorJs\Support\LoadDataByLink;
 
 class EditorJsLinkController extends Controller
 {

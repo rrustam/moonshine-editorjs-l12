@@ -6,7 +6,7 @@ namespace Rrustam\MoonshineEditorJs\Providers;
 
 use Illuminate\Support\Facades\Route;
 use Illuminate\Support\ServiceProvider;
-use Sckatik\MoonshineEditorJs\RenderEditorJs;
+use Rrustam\MoonshineEditorJs\RenderEditorJs;
 
 final class MoonshineEditorJsServiceProvider extends ServiceProvider
 {

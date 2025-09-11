@@ -44,7 +44,7 @@
     },
     "autoload": {
         "psr-4": {
-            "Sckatik\\MoonshineEditorJs\\": "src/"
+            "Rrustam\\MoonshineEditorJs\\": "src/"
         }
     },
     "conflict": {
