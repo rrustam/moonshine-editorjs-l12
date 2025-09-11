@@ -1,5 +1,9 @@
 ## EditorJs block editor for MoonShine
 
+
+It's fork github.com/Sckatik/moonshine-editorjs/
+Updated for laravel 12 and higher 
+
 ## Demo
 
 You can can play with the demo [here](https://editorjs.io/)
